@@ -4,6 +4,8 @@ A dome button drops the starting gate (2 solenoids) and starts 4 timers. A
 TCRT5000 at the end of each lane stops that lane's time, shown on a 4-digit
 display per lane.
 
+![3D view of the board: four display outlines along the top, the XL7219 drivers under them, the ESP32-S3 SuperMini headers bottom left, the sensor, solenoid and button sockets along the bottom edge, and the framed power blocks bottom right](docs/3d-view.webp)
+
 216 × 52 mm, 2 layers, GND pour on the bottom. All SMD parts are on the top
 side for JLCPCB assembly. You hand-solder only the through-hole parts: the
 4 displays, the 2 ESP32 female headers and the 8 JST XH connectors.

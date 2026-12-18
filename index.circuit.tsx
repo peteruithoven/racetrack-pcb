@@ -228,7 +228,7 @@ const SensorLane = ({ i }: { i: number }) => {
         resistance="220"
         footprint="0805"
         pcbX={x - 8}
-        pcbY={BOTTOM + 8}
+        pcbY={BOTTOM + 7}
         pcbRotation={90}
         schX={sx - 0.6}
         schY={-6.5}
@@ -241,7 +241,7 @@ const SensorLane = ({ i }: { i: number }) => {
         resistance="10k"
         footprint={R0603}
         pcbX={x - 8}
-        pcbY={BOTTOM + 4}
+        pcbY={BOTTOM + 3.5}
         pcbRotation={90}
         schX={sx + 0.6}
         schY={-6.5}
