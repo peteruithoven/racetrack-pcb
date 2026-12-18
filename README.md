@@ -1,4 +1,4 @@
-# Racebaan: 4-lane race timer board (tscircuit)
+# Racetrack: 4-lane race timer board (tscircuit)
 
 A dome button drops the starting gate (2 solenoids) and starts 4 timers. A
 TCRT5000 at the end of each lane stops that lane's time, shown on a 4-digit
