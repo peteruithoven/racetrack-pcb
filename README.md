@@ -138,8 +138,8 @@ between lane 4 and SOL 1, so nothing else is stacked above the sockets.
 12V (VBUS) and the solenoid return (SOL_N) are 0.6 mm traces, plenty for the
 ~1.6 A pulses.
 
-Each power block has a silkscreen frame with a knocked-out title on its top
-edge ("USB-C PD 12V IN" and "12V -> 5V BUCK"), so you can see which parts
+Each power block has a silkscreen frame with a knocked-out title in its
+top-left corner ("USB-C PD 12V IN" and "12V -> 5V BUCK"), so you can see which parts
 belong together. The PD frame is open at the bottom, where the USB-C socket
 sits on the board edge.
 

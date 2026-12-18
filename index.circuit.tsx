@@ -772,7 +772,7 @@ export default () => (
     {/* ======================================================== Silkscreen */}
     {/*
       Functional blocks: a silkscreen frame with a knocked-out title (white
-      tab, text in solder-mask colour) on its top edge. Frame edges follow the
+      tab, text in solder-mask colour) inside its top-left corner. Frame edges follow the
       parts' courtyards; the PD frame is open at the bottom, where the USB-C
       socket sits on the board edge.
     */}
@@ -788,8 +788,9 @@ export default () => (
     />
     <silkscreentext
       text="12V -> 5V BUCK"
-      pcbX={BUCK_X - 10.5}
-      pcbY={BUCK_Y + 5.9}
+      anchorAlignment="top_left"
+      pcbX={BUCK_X - 17.1 + 0.33}
+      pcbY={BUCK_Y + 5.9 - 0.33}
       fontSize={0.9}
       isKnockout
       knockoutPadding={0.25}
@@ -798,15 +799,16 @@ export default () => (
       strokeWidth={0.15}
       route={[
         { x: USB_X - 5.6, y: BOTTOM + 0.3 },
-        { x: USB_X - 5.6, y: BOTTOM + 20.7 },
-        { x: USB_X + 6.6, y: BOTTOM + 20.7 },
+        { x: USB_X - 5.6, y: BOTTOM + 21.2 },
+        { x: USB_X + 6.6, y: BOTTOM + 21.2 },
         { x: USB_X + 6.6, y: BOTTOM + 0.3 },
       ]}
     />
     <silkscreentext
       text="USB-C PD 12V IN"
-      pcbX={USB_X + 0.5}
-      pcbY={BOTTOM + 20.7}
+      anchorAlignment="top_left"
+      pcbX={USB_X - 5.6 + 0.33}
+      pcbY={BOTTOM + 21.2 - 0.33}
       fontSize={0.9}
       isKnockout
       knockoutPadding={0.25}
