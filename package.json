@@ -1,0 +1,14 @@
+{
+  "name": "racebaan-pcb",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "tsci build",
+    "dev": "tsci dev"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19.3.4",
+    "tscircuit": "^0.0.3368"
+  }
+}

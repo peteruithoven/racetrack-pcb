@@ -1,0 +1,10 @@
+node_modules/
+
+# tscircuit build output and caches
+dist/
+checks/
+.tscircuit/
+.tscircuit-build-history/
+
+# Local scratch files and old-version backups
+debug/
